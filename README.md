@@ -61,7 +61,7 @@ python cbe_agent.py
 
 ## 作者 | Author
 
-**舒鸽鸿（OldShu）** · 约束型AI建造者
+**OldShu** · 约束型AI建造者
 
 > I build AI that knows what not to do.
 
