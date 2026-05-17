@@ -4,7 +4,7 @@ CBE Agent V2.0 — 认知框架引擎
 三层架构：C(语境锚定) / B(边界管控) / E(范式对齐)
 模型无关，挂载任何 OpenAI 兼容 API
 
-舒鸽鸿 | 长沙 | 2026
+OldShu | Changsha | 2026
 """
 
 import os, json, requests
