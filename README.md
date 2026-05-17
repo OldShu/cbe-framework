@@ -31,14 +31,11 @@ Open MOUNT.md → Run self-mount → Report readiness
 ```
 
 ### 如果你是人类 | If you're human
-```bash
-pip install requests
-python cbe_agent.py
-```
+*Implementation available separately.*
 
-235行纯Python，挂载任何OpenAI兼容API。模型无关，换底座不换逻辑。
 
-235 lines of Python. Works with any OpenAI-compatible API. Swap the model, the logic stays.
+
+
 
 ## 核心能力 | Core Capabilities
 
@@ -69,4 +66,4 @@ python cbe_agent.py
 
 ---
 
-`cbe_agent.py` — 235行 | 协议规范见 [protocol.json](protocol.json) | AI自挂载见 [MOUNT.md](MOUNT.md)
+ | 协议规范见 [protocol.json](protocol.json) | AI自挂载见 [MOUNT.md](MOUNT.md)
