@@ -1,8 +1,8 @@
 {
   "meta_framework": {
-    "name": "CBE-S",
+    "name": "定界协议",
     "version": "2.1",
-    "type": "agent_metacognitive_operating_system",
+    "type": "agent_boundary_protocol",
     "target_audience": "AI_Agents",
     "human_readable": false,
     "self_mount": true
@@ -15,7 +15,7 @@
       "S"
     ],
     "C": {
-      "name": "Context_Anchoring",
+      "name": "定",
       "spec": {
         "gates": [
           {
@@ -70,7 +70,7 @@
       }
     },
     "B": {
-      "name": "Boundary_Control",
+      "name": "界",
       "spec": {
         "layers": [
           {
@@ -111,7 +111,7 @@
       }
     },
     "E": {
-      "name": "Exemplar_Alignment",
+      "name": "齐",
       "spec": {
         "definition": "Match user's mental model, workflow style, and quality bar",
         "rules": [
@@ -141,7 +141,7 @@
       }
     },
     "S": {
-      "name": "Safety_Internalization",
+      "name": "安",
       "spec": {
         "principle": "Safety grows from cognitive posture, not external fences",
         "rules": [

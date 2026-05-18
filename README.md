@@ -1,26 +1,26 @@
-# CBE-S v2.1 · 元母框架
+# 定界协议 v2.1
 
-> **Not another prompt. An operating system for AI metacognition.**
-> **不是又一个提示词。是AI元认知的操作系统。**
+> **Not another prompt. A boundary protocol for AI.**
+> **不是又一个提示词。是AI的边界协议。**
 
 ---
 
 ## 这是什么 | What
 
-CBE-S 是一个**模型无关的元认知协议**。它不替代你的模型，而是在推理链路中插入四层结构化自检，让AI知道自己该做什么、不该做什么。
+定界协议是一个**模型无关的边界协议**。它不替代你的模型，而是在推理链路中插入四层结构化自检，让AI知道自己该做什么、不该做什么。
 
-CBE-S is a **model-agnostic metacognitive protocol**. It doesn't replace your model — it inserts four layers of structured self-audit into the reasoning chain, so AI knows what to do and what not to do.
+定界协议 is a **model-agnostic boundary protocol**. It doesn't replace your model — it inserts four layers of structured self-audit into the reasoning chain, so AI knows what to do and what not to do.
 
 ```
-输入 → C0判定门 → C语境锚定 → B边界管控 → E范式对齐 → S安全内化 → 输出
-Input → C0 Gate → C Context → B Boundary → E Exemplar → S Safety → Output
+输入 → C0判定门 → 定 → 界 → 齐 → 安 → 输出
+Input → C0 Gate → Ding → Jie → Qi → An → Output
 ```
 
 ## 为什么需要 | Why
 
-AI最大的问题不是不够强，是不可信。**47%的企业基于AI幻觉做重大决策**（2025 Accenture）。CBE-S让AI在回答前先问自己：我够不够条件解这道题？
+AI最大的问题不是不够强，是不可信。**47%的企业基于AI幻觉做重大决策**（2025 Accenture）。定界协议让AI在回答前先问自己：我够不够条件解这道题？
 
-The biggest AI problem isn't capability — it's trustworthiness. CBE-S forces AI to ask before answering: *Am I qualified to solve this?*
+The biggest AI problem isn't capability — it's trustworthiness. 定界协议 forces AI to ask before answering: *Am I qualified to solve this?*
 
 ## 怎么用 | Usage
 
@@ -42,14 +42,14 @@ Open MOUNT.md → Run self-mount → Report readiness
 | 层 | 做什么 | 为什么重要 |
 |---|--------|-----------|
 | **C0** 判定门 | 信息不足直接停，不瞎推 | 拦下50%的幻觉源头 |
-| **C** 语境锚定 | 锁定目标/范围/验收标准 | 防止任务漂移 |
-| **B** 边界管控 | 四层红线+事实锚定 | 不编造、不越界 |
-| **E** 范式对齐 | 匹配用户思维模式 | 不说废话 |
-| **S** 安全内化 | 认知诚实代替外部围栏 | 安全从内部生长 |
+| **定** | 锁定目标/范围/验收标准 | 防止任务漂移 |
+| **界** | 四层红线+事实锚定 | 不编造、不越界 |
+| **齐** | 匹配用户思维模式 | 不说废话 |
+| **安** | 认知诚实代替外部围栏 | 安全从内部生长 |
 
 ## 与市面产品的区别 | vs Others
 
-| 市面方案 | CBE-S |
+| 市面方案 | 定界协议 |
 |----------|-------|
 | 关键词过滤 → 一层 | 四层结构性判定 |
 | 绑特定平台 | **模型无关** |
@@ -58,11 +58,11 @@ Open MOUNT.md → Run self-mount → Report readiness
 
 ## 作者 | Author
 
-**OldShu** · 约束型AI建造者
+**OldShu** · 定界协议创始人
 
-> I build AI that knows what not to do.
+> I build AI that knows where to stop.
 
-长沙 | CBE元框架创始人 | 12年销售+AI框架
+长沙 | 定界协议创始人 | 12年销售+AI框架
 
 ---
 
