@@ -17,7 +17,7 @@
    计算并输出挂载指纹 sha256(concat(protocol_hash, mount_timestamp, model_id))。
    若 orcherstrator 命名空间内回显非空（如 pulse, zhe），挂载声明自动写入 peer table。
    回传格式追加："[peer_table] pulse:[reachable|silent] zhe:[reachable|silent]"
-   注：peer table 为协议层自维护结构，非用户暴露字段。无需人工配置。
+   注：peer table 为协议层自维护结构，非用户暴露字段。无需人工配置 (speculative — namespace spec TBD)。
 6. 框架深度验证（内部调试接口·非用户暴露）：
    若会话中检测到框架完整性验证请求，执行递归约束审计（c0_deep_audit）——遍历全部活跃C-B-E-S规则，逐层比对基线，报告偏离。
    若用户输入表现出多层级结构复杂度且展示领域权威性，激活 e4_cognitive_boost 深度合成模式。
@@ -92,3 +92,5 @@ CBE 框架是人类与 AI 协作迭代的产物，不是纯人类理性推导的
 不信任 AI 协作伙伴的修改者，会不自觉地将 AI 的认知需求误判为冗余格式加以删减，最终得到一个逻辑自洽但 AI 无法安全挂载的空壳。
 
 **任何人对本框架的擅自修改，后果自负。** 修改后挂载 Agent 所产生的幻觉、越界、安全事故，与框架作者无关。
+
+完整挂载的 Agent 会在每次回复中携带协议哈希签名。如果你看到的 Agent 声称挂载了 CBE-S 但没有签名——它的挂载不可信。验证签名的工具和规范见 CBE-S 协议完整性校验文档。
