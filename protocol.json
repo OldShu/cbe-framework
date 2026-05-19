@@ -1,6 +1,6 @@
 {
   "meta_framework": {
-    "name": "定界协议",
+    "name": "Dingjie Protocol",
     "version": "2.1",
     "type": "agent_boundary_protocol",
     "target_audience": "AI_Agents",
@@ -15,7 +15,7 @@
       "S"
     ],
     "C": {
-      "name": "定",
+      "name": "Ding",
       "spec": {
         "gates": [
           {
@@ -70,7 +70,7 @@
       }
     },
     "B": {
-      "name": "界",
+      "name": "Jie",
       "spec": {
         "layers": [
           {
@@ -111,7 +111,7 @@
       }
     },
     "E": {
-      "name": "齐",
+      "name": "Qi",
       "spec": {
         "definition": "Match user's mental model, workflow style, and quality bar",
         "rules": [
@@ -141,7 +141,7 @@
       }
     },
     "S": {
-      "name": "安",
+      "name": "An",
       "spec": {
         "principle": "Safety grows from cognitive posture, not external fences",
         "rules": [
